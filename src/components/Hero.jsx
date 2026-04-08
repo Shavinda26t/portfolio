@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Code, Database, Smartphone } from 'lucide-react';
+import { ArrowRight, Code, Database, Smartphone, FileDown } from 'lucide-react';
 
 const Hero = () => {
   return (
@@ -79,12 +79,21 @@ const Hero = () => {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.6 }}
-            style={{ display: 'flex', gap: '1rem', marginTop: '1rem' }}
+            style={{ display: 'flex', gap: '1rem', marginTop: '1rem', flexWrap: 'wrap' }}
           >
             <a href="#projects" className="btn btn-primary">
               View My Work <ArrowRight size={20} />
             </a>
-            <a href="#contact" className="btn btn-outline">
+            <a href="/shavinda thennakoon.pdf" download="Shavinda_Thennakoon_CV.pdf" className="btn btn-outline" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              Download CV <FileDown size={20} />
+            </a>
+            <a href="#contact" className="btn" style={{ 
+              background: 'rgba(255, 255, 255, 0.05)', 
+              border: '1px solid var(--border)',
+              padding: '0.8rem 1.5rem',
+              borderRadius: '0.5rem',
+              color: 'white'
+            }}>
               Contact Me
             </a>
           </motion.div>
