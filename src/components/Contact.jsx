@@ -16,7 +16,7 @@ const Contact = () => {
         <div>
           <h2 style={{ fontSize: '3rem', marginBottom: '1.5rem' }}>Let's <span className="gradient-text">Connect</span>.</h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '1.25rem', marginBottom: '3rem' }}>
-            I am currently seeking software engineering internship opportunities starting [Month, Year]. 
+            I am currently seeking software engineering internship opportunities starting immediately. 
             If you have a project that needs a data-driven approach, let's talk.
           </p>
           

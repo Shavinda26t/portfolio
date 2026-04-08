@@ -20,7 +20,7 @@ const Footer = () => {
           PORTFOLIO.
         </div>
         <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>
-          &copy; {new Date().getFullYear()} Designed & Developed with 💻 and ☕ by [Your Name].
+          &copy; {new Date().getFullYear()} Designed & Developed with 💻 and ☕ by Shavinda Thennakoon.
         </p>
         <div style={{ display: 'flex', justifyContent: 'center', gap: '2rem', marginTop: '1.5rem', color: 'var(--text-muted)', fontSize: '0.8rem' }}>
           <a href="#about" className="nav-link">About</a>
